@@ -3,16 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#081326">
-  <meta name="description" content="MyRoutine is a training journal for Android. Build routines, log strength and GPS cardio, follow your progress, and share milestones with friends.">
-  <meta property="og:title" content="MyRoutine — Make every session count">
-  <meta property="og:description" content="Plan your lifts, track your routes, and build a training routine you can stick with.">
+  <meta name="theme-color" content="#121116">
+  <meta name="description" content="MyRoutine brings strength training, GPS cardio, progress, coaching and community into one thoughtful training companion. Build a routine that fits real life.">
+  <meta property="og:title" content="MyRoutine — Find your training rhythm">
+  <meta property="og:description" content="Plan your week, log each set, record your route and make consistency feel rewarding.">
   <meta property="og:type" content="website">
-  <title>MyRoutine — Make every session count</title>
-  <link rel="icon" href="assets/icon.png?v=2.15.6">
+  <meta property="og:image" content="https://myroutine-app.vercel.app/assets/hero.jpg">
+  <title>MyRoutine — Find your training rhythm</title>
+  <link rel="icon" href="assets/icon.png?v=2.15.7">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="site.js" defer></script>
 </head>
@@ -20,119 +21,166 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header" id="top">
     <nav class="shell navigation" aria-label="Main navigation">
-      <a class="brand" href="#top"><img src="assets/icon.png?v=2.15.6" alt="" width="36" height="36">MyRoutine</a>
+      <a class="brand" href="#top"><img src="assets/icon.png?v=2.15.7" alt="" width="38" height="38"><span>myroutine<span class="brand-dot">.</span></span></a>
       <div class="nav-links">
-        <a href="#preview">Inside the app</a>
-        <a href="#community">Community</a>
+        <a href="#experience">The experience</a>
+        <a href="#coach">Your training, understood</a>
+        <a href="#download">Get the app</a>
       </div>
-      <a class="button button-outline" href="#download">Get the app <span aria-hidden="true">↓</span></a>
+      <a class="button button-small" href="#download">Start your routine <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
       <div class="shell hero-grid">
         <div class="hero-copy">
-          <h1 id="hero-title">Make every<br>session <em>count.</em></h1>
-          <p>Plan your lifts, log your runs, and see how far you’ve come. Keep your training in one journal that goes wherever you do.</p>
+          <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR TRAINING COMPANION <span class="eyebrow-version">ANDROID · 2.15.7</span></p>
+          <h1 id="hero-title">Find your<br>training <em>rhythm.</em></h1>
+          <p class="hero-lede">Plan your week, log every set, record your route, and turn showing up into progress. One focused space for the way you train.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#download">Get MyRoutine for Android <span aria-hidden="true">↓</span></a>
-            <a class="text-link" href="#preview">See the app <span aria-hidden="true">↘</span></a>
+            <a class="button button-primary" href="#download">Get MyRoutine <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#experience">Explore the experience <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-notes" aria-label="Product highlights">
+            <span><i aria-hidden="true">✦</i> Offline-ready workout logging</span>
+            <span><i aria-hidden="true">✦</i> Built for real training days</span>
           </div>
         </div>
-        <div class="hero-visual">
+        <div class="hero-visual" aria-label="Preview of the MyRoutine workout app">
           <div class="hero-photo" aria-hidden="true"></div>
+          <div class="visual-orbit orbit-one" aria-hidden="true"></div>
+          <div class="visual-orbit orbit-two" aria-hidden="true"></div>
           <figure class="device hero-device">
-            <img src="assets/strength.jpg" width="540" height="1212" alt="MyRoutine workout screen showing the current exercise and compact rows for the other exercises" fetchpriority="high">
+            <div class="device-camera" aria-hidden="true"></div>
+            <img src="assets/strength.jpg" width="540" height="1212" alt="MyRoutine active workout screen with exercises and set logging" fetchpriority="high">
           </figure>
+          <div class="float-card float-xp"><span class="float-icon" aria-hidden="true">✦</span><span><b>Consistency, rewarded</b><small>Quests · streaks · XP</small></span></div>
+          <div class="float-card float-session"><span class="pulse" aria-hidden="true"></span><span><b>Your next session</b><small>Ready when you are</small></span></div>
         </div>
+      </div>
+      <div class="shell proof-strip">
+        <span><b>397+</b> exercises to explore</span>
+        <span class="proof-divider" aria-hidden="true"></span>
+        <span><b>5</b> ways to log movement</span>
+        <span class="proof-divider" aria-hidden="true"></span>
+        <span>Made for <b>Android</b></span>
       </div>
     </section>
-    <section class="section shell" id="preview" aria-labelledby="preview-title">
+
+    <section class="experience section shell" id="experience" aria-labelledby="experience-title">
       <div class="section-heading">
-        <h2 id="preview-title">Your next session<br>starts here.</h2>
-        <p>From the workout you planned to the progress you earned.</p>
+        <div><p class="eyebrow eyebrow-dark">A LITTLE MORE IN YOUR CORNER</p><h2 id="experience-title">Your whole training life.<br><em>In one place.</em></h2></div>
+        <p>From the first set to the long view, MyRoutine helps make training feel clear, personal, and worth coming back to.</p>
       </div>
-      <div class="preview-grid">
-        <div class="preview-options">
+      <div class="experience-grid">
+        <div class="experience-list" aria-label="Explore app features">
           <details data-screen="strength" open>
-            <summary>Strength <span aria-hidden="true"></span></summary>
-            <p>Start with a preset or build your own routine. Reorder exercises as you train, log weight and reps, and keep track of timed holds and rest between sets.</p>
+            <summary><span class="feature-index">01</span><span class="feature-title">Strength, with a plan</span><span class="feature-plus" aria-hidden="true"></span></summary>
+            <p>Build a weekly split or start with a preset. Reuse templates, group supersets, set rep ranges, and keep your previous performance close while you train.</p>
           </details>
           <details data-screen="cardio">
-            <summary>Cardio <span aria-hidden="true"></span></summary>
-            <p>Record runs, walks, rides, and hikes with GPS. Review pace, splits, and routes, and count steps during on-foot sessions on supported phones.</p>
+            <summary><span class="feature-index">02</span><span class="feature-title">Cardio that goes places</span><span class="feature-plus" aria-hidden="true"></span></summary>
+            <p>Record runs, walks, rides, and hikes with GPS. Follow your route, pace, distance, splits, and goals; on-foot sessions can count steps on supported phones.</p>
           </details>
           <details data-screen="overview">
-            <summary>Progress <span aria-hidden="true"></span></summary>
-            <p>See how your week is shaping up. Follow strength and volume trends, revisit personal records, and work toward your next training goal.</p>
+            <summary><span class="feature-index">03</span><span class="feature-title">Progress you can feel</span><span class="feature-plus" aria-hidden="true"></span></summary>
+            <p>See strength, volume, consistency, and bodyweight trends over time. Revisit records, your training journal, weekly quests, and the milestones you have earned.</p>
           </details>
           <details data-screen="community">
-            <summary>Community <span aria-hidden="true"></span></summary>
-            <p>See your friends’ training, share workout results, and join friend or gym challenges.</p>
+            <summary><span class="feature-index">04</span><span class="feature-title">A community that moves</span><span class="feature-plus" aria-hidden="true"></span></summary>
+            <p>Follow friends, share a workout or routine, celebrate milestones, and join opt-in challenges with friends or your gym.</p>
           </details>
         </div>
-        <figure class="preview-visual">
-          <div class="device preview-device">
-            <img id="preview-image" src="assets/strength.jpg" width="540" height="1212" alt="MyRoutine workout screen showing the current exercise and compact rows for the other exercises" loading="lazy">
+        <figure class="preview-panel">
+          <div class="preview-heading"><span class="preview-live"><i aria-hidden="true"></i> INSIDE MYROUTINE</span><span class="preview-count" id="preview-count">01 / 04</span></div>
+          <div class="preview-device device">
+            <div class="device-camera" aria-hidden="true"></div>
+            <img id="preview-image" src="assets/strength.jpg" width="540" height="1212" alt="MyRoutine strength workout screen with set logging" loading="lazy">
           </div>
-          <figcaption id="preview-caption">Workout logger</figcaption>
+          <figcaption id="preview-caption">A focused workout, from warm-up to finish.</figcaption>
+          <div class="preview-progress" aria-hidden="true"><span></span></div>
         </figure>
       </div>
     </section>
-    <section class="community" id="community" aria-labelledby="community-title">
-      <div class="shell community-grid">
-        <div>
-          <h2 id="community-title">Train with<br>your people.</h2>
-          <p>Find friends and verified gyms, share a workout you’re proud of, and save a routine to try next.</p>
+
+    <section class="coach-section" id="coach" aria-labelledby="coach-title">
+      <div class="shell coach-grid">
+        <div class="coach-art" aria-hidden="true">
+          <div class="coach-ring ring-a"></div><div class="coach-ring ring-b"></div>
+          <div class="coach-chip chip-top"><span>↗</span> WEEKLY CHECK-IN</div>
+          <div class="coach-card">
+            <div class="coach-card-top"><span class="coach-spark">✦</span><span>MYROUTINE ASSISTANT</span></div>
+            <p>“How should I adjust next week?”</p>
+            <div class="coach-answer"><span class="answer-line"></span><span class="answer-line short"></span><span class="answer-line"></span></div>
+            <div class="coach-tags"><span>Training history</span><span>Weekly coaching</span></div>
+          </div>
+          <div class="coach-chip chip-bottom"><span class="coach-signal"></span> BUILT AROUND YOUR TRAINING</div>
         </div>
-        <ul class="community-features">
-          <li><h3>Talk training</h3><p>Follow friends, comment on milestones, and reply to the people you train with.</p></li>
-          <li><h3>Trade routines</h3><p>Send someone a template or save routines into collections you can return to.</p></li>
-          <li><h3>Make it a challenge</h3><p>Compete with friends or gym members on planks, running distance, or weekly consistency.</p></li>
-        </ul>
+        <div class="coach-copy">
+          <p class="eyebrow">A SMARTER TRAINING PARTNER</p>
+          <h2 id="coach-title">Your training,<br><em>understood.</em></h2>
+          <p>Ask the workout assistant about your training. Get a weekly coaching recap, reflect on a cardio session, or explore a routine adjustment with your history in context.</p>
+          <p class="coach-note"><span aria-hidden="true">✦</span> Assistant features that use online coaching need an internet connection. Your regular workout logging is ready offline.</p>
+          <a class="text-link" href="#download">See what you can build <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </section>
-    <section class="section shell" aria-labelledby="tools-title">
+
+    <section class="details-section section shell" aria-labelledby="details-title">
       <div class="section-heading">
-        <h2 id="tools-title">Built for real<br>training days.</h2>
+        <div><p class="eyebrow eyebrow-dark">THOUGHTFUL BY DESIGN</p><h2 id="details-title">The details make<br><em>the difference.</em></h2></div>
+        <p>Powerful enough to grow with you. Calm enough to stay out of your way.</p>
       </div>
-      <div class="tools-grid">
-        <article class="tool">
-          <h3>Keep your history handy</h3>
-          <p>Train offline, return to saved drafts, and search past sessions. Export your data or sync workouts between devices with your account.</p>
+      <div class="details-grid">
+        <article class="detail-card">
+          <span class="detail-symbol symbol-lavender" aria-hidden="true">↻</span>
+          <h3>Keep the thread</h3>
+          <p>Recoverable drafts, rest timers, background notifications, and previous-set references help you stay in the flow.</p>
+          <span class="detail-meta">SAVE · RESUME · REPEAT</span>
         </article>
-        <article class="tool">
-          <h3>Get help with the next session</h3>
-          <p>Review your week, adapt a workout to the equipment you have, or recap a run. An optional offline model is available in the app.</p>
+        <article class="detail-card">
+          <span class="detail-symbol symbol-lime" aria-hidden="true">✦</span>
+          <h3>Make consistency count</h3>
+          <p>Earn XP, grow your streak, and claim weekly quests. Rest days belong in a routine that lasts.</p>
+          <span class="detail-meta">QUESTS · RANKS · MILESTONES</span>
         </article>
-        <article class="tool">
-          <h3>Stay in the session</h3>
-          <p>Check workout progress and cardio metrics from Android notifications on supported devices.</p>
+        <article class="detail-card">
+          <span class="detail-symbol symbol-peach" aria-hidden="true">⌁</span>
+          <h3>Your data, in your hands</h3>
+          <p>Train offline, export a workout CSV, or create a full JSON backup that includes your routines and preferences.</p>
+          <span class="detail-meta">OFFLINE · EXPORT · BACKUP</span>
         </article>
       </div>
     </section>
+
     <section class="download" id="download" aria-labelledby="download-title">
+      <div class="download-glow" aria-hidden="true"></div>
       <div class="shell download-grid">
         <div>
-          <h2 id="download-title">The next one<br>is yours.</h2>
-          <p>Download the latest MyRoutine for Android.</p>
+          <p class="eyebrow">MYROUTINE FOR ANDROID · VERSION 2.15.7</p>
+          <h2 id="download-title">Start where<br><em>you are.</em></h2>
+          <p class="download-lede">One session at a time. Your routine is ready when you are.</p>
         </div>
         <div class="download-actions">
-          <a class="button button-download" href="https://github.com/Sidtheogdeveloper/myroutine-website/releases/download/v2.15.7/MyRoutine-Flutter-2.15.7.apk">Download 2.15.7 <span aria-hidden="true">↓</span></a>
-          <p>Signed APK · 64-bit Android 7.0 or later</p>
+          <a class="button button-download" href="https://github.com/Sidtheogdeveloper/myroutine-website/releases/download/v2.15.7/MyRoutine-Flutter-2.15.7.apk">Download MyRoutine 2.15.7 <span aria-hidden="true">↓</span></a>
+          <p class="download-meta">Signed Android APK <span>·</span> Android 7.0 or later</p>
+          <a class="release-link" href="https://github.com/Sidtheogdeveloper/myroutine-website/releases/tag/v2.15.7" target="_blank" rel="noreferrer">Release details and updates <span aria-hidden="true">↗</span></a>
           <details class="install">
-            <summary>Installation and updates</summary>
-            <p>Open the downloaded APK and allow installs from your browser or file manager if Android asks. To keep your sessions, install the update over your existing app.</p>
+            <summary>Installing or updating?</summary>
+            <p>Open the downloaded APK and allow installation when Android asks. To keep your workouts, install the update over your existing app. Back up your data before moving to a new device.</p>
           </details>
         </div>
       </div>
     </section>
   </main>
   <footer class="footer">
-    <div class="shell footer-grid">
-      <a class="brand" href="#top"><img src="assets/icon.png?v=2.15.6" alt="" width="30" height="30">MyRoutine</a>
-      <a class="text-link" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    <div class="shell footer-top">
+      <a class="brand footer-brand" href="#top"><img src="assets/icon.png?v=2.15.7" alt="" width="34" height="34"><span>myroutine<span class="brand-dot">.</span></span></a>
+      <p>Built for the work you put in.</p>
+      <a class="text-link" href="https://github.com/Sidtheogdeveloper/MyRoutine" target="_blank" rel="noreferrer">Explore the project <span aria-hidden="true">↗</span></a>
     </div>
+    <div class="shell footer-bottom"><span>© <span id="year">2026</span> MyRoutine</span><a href="#top">Back to top ↑</a><span>Train with intention.</span></div>
   </footer>
 </body>
 </html>
